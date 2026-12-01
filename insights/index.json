@@ -2,6 +2,23 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "frontier-ai-business-quality-pitchbook-q1-2026",
+      "source_id": "0d7171ad6c21eca1dcf6cc3e8594e724b83c3c911aaa3d7498f6e27a881dc588",
+      "title": "前沿 AI 公司的估值，能看出谁更会赚钱吗？",
+      "description": "用五家公司复核 PitchBook 的商业质量评分。收入取哪段时间、融资款何时到账，以及客户在为什么付钱，都可能改变判断。",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "tags": [
+        "AI价值",
+        "商业模式",
+        "企业采购",
+        "估值"
+      ],
+      "kind": "report",
+      "url": "https://kongfurabbitz.github.io/insights/frontier-ai-business-quality-pitchbook-q1-2026/",
+      "content_sha256": "e641e0eef3c8465dcfe8fdb6b5dcfb67110751465c50184b28f57da1fcec9d96"
+    },
+    {
       "slug": "high-quality-datasets-enterprise-operating-model",
       "source_id": "a646bbe604f1df78b5a9a4677abc589371754c7f165a2c97b2e4c80cfec3788f",
       "title": "一家企业怎样积累真正可用的数据集",
