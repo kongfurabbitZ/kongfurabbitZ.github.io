@@ -19,6 +19,23 @@
       "content_sha256": "e641e0eef3c8465dcfe8fdb6b5dcfb67110751465c50184b28f57da1fcec9d96"
     },
     {
+      "slug": "ai-job-redesign-demand-us-bcg-2026",
+      "source_id": "e50153ff4f463da7de4065b596850678a85c0a10e8dc0216ebc81584439329be",
+      "title": "AI 可能重塑半数美国岗位，企业怎样算用工需求？",
+      "description": "BCG 估算未来两三年美国 50%–55% 的岗位可能改变工作方式。从六类岗位和一个客服算例，看懂任务自动化、生产率与人数之间的关系。",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "tags": [
+        "劳动力市场",
+        "工作设计",
+        "AI价值",
+        "人力资源"
+      ],
+      "kind": "report",
+      "url": "https://kongfurabbitz.github.io/insights/ai-job-redesign-demand-us-bcg-2026/",
+      "content_sha256": "0196d5a5699b8c9f9c2ffa67e251be9dc7d03f1c7f04f2e931f269ccb68b4053"
+    },
+    {
       "slug": "high-quality-datasets-enterprise-operating-model",
       "source_id": "a646bbe604f1df78b5a9a4677abc589371754c7f165a2c97b2e4c80cfec3788f",
       "title": "一家企业怎样积累真正可用的数据集",
