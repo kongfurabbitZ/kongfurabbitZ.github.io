@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "wef-future-of-jobs-2027",
+      "source_id": "f7b7a919998dd18ec3887a0eab4c0d5b4fbf705cee1be36fae2c3900d65e5970",
+      "title": "净增背后的双边洗牌，AI时代岗位与技能如何真正转身",
+      "description": "基于世界经济论坛《2027年未来就业报告》，拆解3.45亿岗位结构性周转、邻近转岗塌缩、工作流重设计与员工核心技能退化的治理证据。",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "tags": [
+        "未来就业",
+        "智能体",
+        "技能转型",
+        "工作流重设计",
+        "AI治理"
+      ],
+      "kind": "report",
+      "url": "https://kongfurabbitz.github.io/insights/wef-future-of-jobs-2027/",
+      "content_sha256": "56b32af581880b106fc33a8662898f24faab209d281b40582a3710dc85aab078"
+    },
+    {
       "slug": "frontier-ai-business-quality-pitchbook-q1-2026",
       "source_id": "0d7171ad6c21eca1dcf6cc3e8594e724b83c3c911aaa3d7498f6e27a881dc588",
       "title": "前沿 AI 公司的估值，能看出谁更会赚钱吗？",
