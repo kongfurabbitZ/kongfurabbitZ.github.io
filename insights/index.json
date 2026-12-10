@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "oliver-wyman-300k-voices-global-change-2026",
+      "source_id": "af7f6748cc49de03e68382f7a14cce70b15a2245c7c86f8120b5a02ba11b2110",
+      "title": "30万人的声音：生活改善与主观焦虑背离下的信任迁移、AI生产率J曲线与五代同堂领导力",
+      "description": "拆解奥纬咨询论坛（Oliver Wyman Forum）五年跨国调研：为何客观指标创新高而个体体感下滑，信任如何向邻近圈层收缩，以及组织如何跨越AI生产率J曲线底部。",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "tags": [
+        "全球趋势",
+        "AI生产率",
+        "组织与领导力",
+        "消费者洞察",
+        "证据审计"
+      ],
+      "kind": "report",
+      "url": "https://kongfurabbitz.github.io/insights/oliver-wyman-300k-voices-global-change-2026/",
+      "content_sha256": "76d96a7d0985e9b1dd004c6d834148b767caad97079d611dc2f71f8a811b0e2b"
+    },
+    {
       "slug": "marketing2030-measuring-growth",
       "source_id": "700852564d04d9403756fe1e66a1c72c94ad3bd523d411a7a42940a94e17b90f",
       "title": "营销的贡献，在哪一项经营决定里看得见？",
