@@ -2,6 +2,23 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "marketing2030-measuring-growth",
+      "source_id": "700852564d04d9403756fe1e66a1c72c94ad3bd523d411a7a42940a94e17b90f",
+      "title": "营销的贡献，在哪一项经营决定里看得见？",
+      "description": "读 IRG《营销2030》：从客户反馈到价格、服务与利润，怎样辨认营销真正改变了什么。",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "tags": [
+        "营销战略",
+        "业财协同",
+        "经营度量",
+        "人机协作"
+      ],
+      "kind": "report",
+      "url": "https://kongfurabbitz.github.io/insights/marketing2030-measuring-growth/",
+      "content_sha256": "493cfe3f460649fb822cb0622a8824972745d786cad4274b066b2e0a76c578a2"
+    },
+    {
       "slug": "wef-future-of-jobs-2027",
       "source_id": "f7b7a919998dd18ec3887a0eab4c0d5b4fbf705cee1be36fae2c3900d65e5970",
       "title": "净增背后的双边洗牌，AI时代岗位与技能如何真正转身",
