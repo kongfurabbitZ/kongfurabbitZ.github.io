@@ -2,6 +2,31 @@
   "schema_version": 1,
   "articles": [
     {
+      "slug": "deep-personalization-coco",
+      "source_id": "132f454b09499d61dd6e69114cdd2fa781c4c168a5714496153fd2ebd4cf9587",
+      "title": "主动式智能体该在什么时候开口？",
+      "description": "Coco 把持续观察、长期记忆与介入决策放进同一反馈回路；结果显示适应能提高命中，但打扰成本和长期净收益仍需单独验证。",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "tags": [
+        "论文",
+        "主题·智能体与工具",
+        "方法·智能体记忆",
+        "方法·上下文工程",
+        "方法·人机协作",
+        "方法·基准评测"
+      ],
+      "reading": {
+        "day": "2026-12-12",
+        "key": "373900558a576132278553afa33263a1c350a94204a9c9568a84704c1aa0d05f",
+        "identity": "bibliography",
+        "revision": "bc6c88bafbfd463e8fcdc2a9f96b8c7509ba2736ea05ed23d9bd2417a79a57a0"
+      },
+      "kind": "paper",
+      "url": "https://kongfurabbitz.github.io/insights/deep-personalization-coco/",
+      "content_sha256": "4c34350dd97eb0588121137585fcbfa2b422f0a29c13ac92493bb18e08c2489f"
+    },
+    {
       "slug": "oliver-wyman-300k-voices-global-change-2026",
       "source_id": "af7f6748cc49de03e68382f7a14cce70b15a2245c7c86f8120b5a02ba11b2110",
       "title": "30万人的声音：生活改善与主观焦虑背离下的信任迁移、AI生产率J曲线与五代同堂领导力",
@@ -140,11 +165,11 @@
         "day": "2026-11-19",
         "key": "e3387c59465e0704ba29beb4f9066d4a94747aab9a623e47dadb6ef7b3a5b2b0",
         "identity": "bibliography",
-        "revision": "5ada2847dde5e666551baebceafd86b217134f558716fd3eb1741a3ee874563d"
+        "revision": "60ea5f76f1662a439834768df8bc9834b3228d3f1720a7fc03d61cd79a9d98d7"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/odacell-aqueous/",
-      "content_sha256": "4d0f742c9801c0d0847c9f2ac570e009fbc254307e04bef196ad26f4c7e50340"
+      "content_sha256": "6bbda20d37a4c75949de65607bb71351d9e6ffd75966e164bfde7366460d823c"
     },
     {
       "slug": "materials-screening-pnnl",
@@ -162,11 +187,11 @@
         "day": "2026-11-19",
         "key": "67f41129b8cf3b71068d783534d121cd743fce660542fba693b526057d017cfe",
         "identity": "bibliography",
-        "revision": "ebcf9a7f0c68d3f55d001c3d59c0451cd190e374f14596a39d201fcb98b0b56c"
+        "revision": "353dc94d716a72c936d3933fafb7f5e97af78f522f554837f69d10b06ba3602f"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/materials-screening-pnnl/",
-      "content_sha256": "8f620d5944c8160255ec0b82086bae77719956b1532d1c61ce7213e64159d200"
+      "content_sha256": "4a747ec89186d60f41798116f13ee4b838f77e57d71747e01d256a0926a53c2d"
     },
     {
       "slug": "home-storage-capacity",
@@ -184,11 +209,11 @@
         "day": "2026-11-19",
         "key": "1fe8747f2f346a750071cd93c1b424ae93c93dcbbd18279aa5391a2ff446f4fe",
         "identity": "bibliography",
-        "revision": "79a931d0b137b1de0e54775bb6aaf5687a66725383a242ea820b1de08985bb70"
+        "revision": "c6915e37321f478c5042f9781fe7ce743ef5393439948cfd80c49fc14e5e019f"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/home-storage-capacity/",
-      "content_sha256": "78bef1255f12dd43268751a75468ab90465b99325ea705162bc79d6d967873cf"
+      "content_sha256": "924c4ade1b6a86d16b27053598600266f66e4708fe6b24edc8f8841e3ec5ac8f"
     },
     {
       "slug": "early-battery-life",
@@ -229,11 +254,11 @@
         "day": "2026-11-19",
         "key": "d212760fa7da09e0fcdfa574440e4680702ac67a19a312bb0788c6af2d866285",
         "identity": "bibliography",
-        "revision": "2ad02fbc920fe8a1bda56c48574d00fd20f82e8d2da0046657cdaa3608335b12"
+        "revision": "72602050654928da56f8714e0c280783603767b3cf7708c6f285bad41bae2775"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/closed-loop-fast-charging/",
-      "content_sha256": "4a26c8eeb1c577b52bccb6186ab9e6b5cbcea1c732f800e52898c54aca592593"
+      "content_sha256": "7931ec098ba85325038dd76190bfcb3960d32b494bea2b8c83b43265efd15aff"
     },
     {
       "slug": "clio-electrolytes",
@@ -252,11 +277,11 @@
         "day": "2026-11-19",
         "key": "68529383ae8f81e19f91f4e1f0386a712807cd51a4286a146c5c40f2c03b3488",
         "identity": "bibliography",
-        "revision": "8bbad7e2e035034c6e75576c04f289a0651fcc9ba4ffd94fb463bf1121af43b0"
+        "revision": "d7a60466d02f888ca5a359cffb369c63636ee7d7328b9593be238b04de019c22"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/clio-electrolytes/",
-      "content_sha256": "c0ec5db9a7ab571959f6ec98f24436cc2f1fe758c958cac7e2546839e64295bd"
+      "content_sha256": "b54bd469b4a23cb1a65e09b99f7790d3af30e1322878ce054fcd15e649764c46"
     },
     {
       "slug": "a-lab-materials",
@@ -275,11 +300,11 @@
         "day": "2026-11-19",
         "key": "5d934f967f062cc64ef0f8c0bee651324e7734c9a852631560e0d88f7152ddd2",
         "identity": "bibliography",
-        "revision": "96648bed2630d84c2634fdf3fd456e96f5e5ceaa478964d87de86260b42ba371"
+        "revision": "2df150bbc98103a77e43c708895e2e463b0662ca929da84201309f619afa9c4b"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/a-lab-materials/",
-      "content_sha256": "5c3108e7b5ee96b31f8482150a5a3daee73a4b63989b52c07455ab23204849f2"
+      "content_sha256": "d5356a6c67174c227af7f905be60fffd721a24c98726a32c0fb63ed23e1c1150"
     },
     {
       "slug": "agentic-software",
@@ -297,11 +322,11 @@
         "day": "2026-11-09",
         "key": "6d434ae9b12c1c069fd4b51c4e75ffce866d27d6618d297d0bfc34c4aadb6735",
         "identity": "pdf",
-        "revision": "6a3c1f80d35b134df6e2f14653ad37c27e0fde8c09044779a88a67d9311025e8"
+        "revision": "8ce4d8b9225acb33498efce969460decc79a5a331e320e0c42379b7e6240aac3"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/agentic-software/",
-      "content_sha256": "7016edd44aba844d16c41e5bf56131aad86ec06a436fe7d0fccce082712bbf8a"
+      "content_sha256": "f924a72482033409ff3d2453623adad5bcff379c3136d6de753b728ff4e5c71f"
     },
     {
       "slug": "just-in-time-rl",
@@ -921,11 +946,11 @@
         "day": "2026-07-07",
         "key": "ac3371de282dafb9d927276f156313ccc37c331cd6258ed9896ce13b4b038d62",
         "identity": "pdf",
-        "revision": "75970a2fadea21e0c4e58013ee0cb82cd4b792e7c5ad43f3c2b8e49dfa6949fb"
+        "revision": "9e659b19c703c946b85edd2b02ca4638a5c6324fedbaec709a405acc878c40f6"
       },
       "kind": "paper",
       "url": "https://kongfurabbitz.github.io/insights/ontology-methods-applications/",
-      "content_sha256": "6c02bd3693e6fa391a4ab4876827f6cc5dd67c110a01ca29108b1aa31d2418ec"
+      "content_sha256": "00759f7665efc7514834c3efdbfae873b4f745c64984064e7233123cb58d92a3"
     },
     {
       "slug": "ontology-design-principles",

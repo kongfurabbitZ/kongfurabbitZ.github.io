@@ -15,7 +15,7 @@
     "day": "2026-11-19",
     "key": "1fe8747f2f346a750071cd93c1b424ae93c93dcbbd18279aa5391a2ff446f4fe",
     "identity": "bibliography",
-    "revision": "79a931d0b137b1de0e54775bb6aaf5687a66725383a242ea820b1de08985bb70"
+    "revision": "c6915e37321f478c5042f9781fe7ce743ef5393439948cfd80c49fc14e5e019f"
   },
   "lead": "家用储能很少按实验室的标准流程充放电。Figgener 等人从真实运行中寻找可用的测量窗口，由此估计容量，也暴露出愿意留下完整数据的设备可能与整个总体不同。",
   "sections": [

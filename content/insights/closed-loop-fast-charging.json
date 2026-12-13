@@ -16,7 +16,7 @@
     "day": "2026-11-19",
     "key": "d212760fa7da09e0fcdfa574440e4680702ac67a19a312bb0788c6af2d866285",
     "identity": "bibliography",
-    "revision": "2ad02fbc920fe8a1bda56c48574d00fd20f82e8d2da0046657cdaa3608335b12"
+    "revision": "72602050654928da56f8714e0c280783603767b3cf7708c6f285bad41bae2775"
   },
   "lead": "Attia 等人同时处理两项开支，每个候选要测多久，以及有限试验该分给哪些候选。早期寿命预估与贝叶斯优化分别负责这两个决策，最终用完整循环复核入选协议。",
   "sections": [

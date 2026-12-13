@@ -15,7 +15,7 @@
     "day": "2026-11-09",
     "key": "6d434ae9b12c1c069fd4b51c4e75ffce866d27d6618d297d0bfc34c4aadb6735",
     "identity": "pdf",
-    "revision": "6a3c1f80d35b134df6e2f14653ad37c27e0fde8c09044779a88a67d9311025e8"
+    "revision": "8ce4d8b9225acb33498efce969460decc79a5a331e320e0c42379b7e6240aac3"
   },
   "lead": "把流程中的选择交给智能体，意味着开发时写下的目标和边界，要在运行时经得起检验。这篇架构论文提供了一种看软件的方式，也留下了可靠性与责任归属的问题。",
   "sections": [
